@@ -1,0 +1,4 @@
+interface:
+  display_name: "网页捕获到 Figma"
+  short_description: "把网页和用户流程捕获到 Figma"
+  default_prompt: "使用 $webpage-to-figma-capture 将当前网页捕获为可编辑的 Figma 文件。"
